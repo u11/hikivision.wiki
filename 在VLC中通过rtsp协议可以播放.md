@@ -24,3 +24,6 @@ rtsp://admin:admin001@192.168.1.64:554/h264/ch1/main/av_stream
 VLC是在VLC官方下载的
 结果就可以访问了
 
+http://www.videolan.org/vlc/download-ubuntu.html
+
+无论是linux还是windows都已经亲测 可以播放了 下来就是加油加油加油 
